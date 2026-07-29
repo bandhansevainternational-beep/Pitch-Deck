@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bandhan Seva International - Investor Pitch Deck</title>
+    <style>
+        :root {
+            --primary-blue: #005f73;
+            --dark-blue: #0f172a;
+            --light-bg: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #334155;
+            --border-color: #cbd5e1;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #94a3b8;
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 40px;
+        }
+        .slide {
+            width: 100%;
+            max-width: 900px;
+            aspect-ratio: 16 / 9;
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.15);
+            padding: 40px 50px 30px 50px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+            overflow: hidden;
+            page-break-after: always;
+        }
+        /* Consistent Header across every slide */
+        .slide-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 2px solid var(--primary-blue);
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+        .brand-group {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .brand-logo {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            object-fit: contain;
+        }
+        .brand-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--primary-blue);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin: 0;
+        }
+        .slide-number {
+            font-size: 12px;
+            font-weight: 600;
+            color: #64748b;
+        }
+        h1 {
+            font-size: 32px;
+            color: var(--dark-blue);
+            margin: 0 0 10px 0;
+            line-height: 1.2;
+        }
+        h2 {
+            font-size: 24px;
+            color: var(--dark-blue);
+            margin: 0 0 15px 0;
+        }
+        p, li {
+            font-size: 15px;
+            line-height: 1.5;
+            color: var(--text-main);
+        }
+        .cover-slide {
+            background: linear-gradient(135deg, #0f172a 0%, #005f73 100%);
+            color: white;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .cover-slide h1 { color: #ffffff; font-size: 42px; margin-top: 15px; }
+        .cover-slide p { color: #e2e8f0; font-size: 18px; max-width: 600px; }
+        .cover-logo {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            border: 3px solid white;
+            object-fit: contain;
+            margin-bottom: 10px;
+        }
+        .badge {
+            background: rgba(255, 255, 255, 0.15);
+            color: #38bdf8;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 10px;
+            border: 1px solid rgba(56, 189, 248, 0.3);
+        }
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+        .card {
+            background: var(--light-bg);
+            padding: 15px 20px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+        }
+        .steps-container {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .step-item {
+            background: var(--light-bg);
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 500;
+            border-left: 4px solid var(--primary-blue);
+        }
+        ul { margin: 0; padding-left: 18px; }
+        .footer {
+            font-size: 11px;
+            color: #64748b;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid var(--border-color);
+            padding-top: 10px;
+            margin-top: 10px;
+        }
+        a { color: var(--primary-blue); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .highlight { color: var(--primary-blue); font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <!-- Slide 1: Cover -->
+    <div class="slide cover-slide">
+        <img src="IMG_3813.PNG" alt="Logo" class="cover-logo">
+        <span class="badge">Medical Tourism • Healthcare Concierge • AI Enabled</span>
+        <h1>Bandhan Seva International</h1>
+        <p>Connecting Bangladesh to India's Best Healthcare</p>
+        <p style="margin-top: 25px; font-weight: 600; color: #38bdf8;">Seeking ₹1 Crore Pre-Seed Investment</p>
+    </div>
+
+    <!-- Slide 2: Our Story -->
+    <div class="slide">
+        <div class="slide-header">
+            <div class="brand-group">
+                <img src="IMG_3813.PNG" alt="Logo" class="brand-logo">
+                <span class="brand-title">Bandhan Seva International</span>
+            </div>
+            <span class="slide-number">Slide 02 / 12</span>
+        </div>
+        <div>
+            <h2>Our Story</h2>
+        </div>
+        <div class="card" style="background: #f0fdf4; border-color: #bbf7d0; margin: 10px 0;">
+            <p style="font-size: 17px; color: var(--dark-blue); font-style: italic; margin: 0;">
+                "In 2024, after moving to Bangladesh following my marriage, I witnessed firsthand how difficult it was for Bangladeshi patients to access trusted healthcare in India. That single experience became the foundation of Bandhan Seva International."
+            </p>
+        </div>
+        <div class="footer"><span>Investor Pitch Deck</span><span>Confidential</span></div>
+    </div>
+
+    <!-- Slide 3: The Problem -->
+    <div class="slide">
+        <div class="slide-header">
+            <div class="brand-group">
+                <img src="IMG_3813.PNG" alt="Logo" class="brand-logo">
+                <span class="brand-title">Bandhan Seva International</span>
+            </div>
+            <span class="slide-number">Slide 03 / 12</span>
+        </div>
+        <div>
+            <h2>The Problem</h2>
+            <p style="margin: 0 0 10px 0; font-size: 14px;">Thousands of Bangladeshi patients travel to India every year, yet they struggle with:</p>
+        </div>
+        <div class="grid-2">
+            <div class="card">
+                <ul style="display: flex; flex-direction: column; gap: 8px;">
+                    <li>❌ Choosing the right hospital</li>
+                    <li>❌ Medical Visa processing</li>
+                    <li>❌ Accommodation arrangements</li>
+                    <li>❌ Local Transportation & Cabs</li>
+                </ul>
+            </div>
+            <div class="card">
+                <ul style="display: flex; flex-direction: column; gap: 8px;">
+                    <li>❌ Language barriers</li>
+                    <li>❌ Lack of dependable local support</li>
+                    <li>❌ Absolute Trust & Transparency</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer"><span>Investor Pitch Deck</span><span>Confidential</span></div>
+    </div>
+
+    <!-- Slide 4: Our Solution -->
+    <div class="slide">
+        <div class="slide-header">
+            <div class="brand-group">
+                <img src="IMG_3813.PNG" alt="Logo" class="brand-logo">
+                <span class="brand-title">Bandhan Seva International</span>
+            </div>
+            <span class="slide-number">Slide 04 / 12</span>
+        </div>
+        <div>
+            <h2>Our Solution</h2>
+            <p style="margin: 0 0 10px 0; font-size: 14px;">One trusted partner. One journey. One seamless experience.</p>
+        </div>
+        <div class="grid-2">
+            <div class="card">
+                <p style="margin-top:0; font-weight:bold;">We Coordinate:</p>
+                <ul style="font-size: 13px; display: grid; grid-template-columns: 1fr 1fr; gap: 4px;">
+                    <li>🏥 Hospitals</li>
+                    <li>🩺 Specialists</li>
+                    <li>📄 Medical Visa</li>
+                    <li>🏨 Accommodation</li>
+                    <li>🚕 Cab Pickup</li>
+                    <li>📱 Local SIM</li>
+                    <li>💧 Welcome Kit</li>
+                    <li>👨‍⚕️ Companion</li>
+                </ul>
+            </div>
+            <div class="card" style="display: flex; align-items: center; background: #f0fdfa; border-color: #ccfbf1;">
+                <p style="margin:0;"><strong>AI Advantage:</strong> AI automates repetitive administrative workflows while our dedicated people deliver compassionate, on-the-ground support.</p>
+            </div>
+        </div>
+        <div class="footer"><span>Investor Pitch Deck</span><span>Confidential</span></div>
+    </div>
+
+    <!-- Slide 5: Patient Journey -->
+    <div class="slide">
+        <div class="slide-header">
+            <div class="brand-group">
+                <img src="IMG_3813.PNG" alt="Logo" class="brand-logo">
+                <span class="brand-title">Bandhan Seva International</span>
+            </div>
+            <span class="slide-number">Slide 05 / 12</span>
+        </div>
+        <div>
+            <h2>Patient Journey</h2>
+        </div>
+        <div class="steps-container">
+            <div class="step-item">1. Patient Contacts Us → 2. Medical Reports → 3. Hospital Selection → 4. Appointment Confirmation</div>
+            <div class="step-item">5. Visa Assistance → 6. Travel Planning → 7. Airport / Station Pickup → 8. Hotel Check-in</div>
+            <div class="step-item">9. Hospital Visit & Companion → 10. Treatment Execution → 11. Safe Return Home</div>
+        </div>
+        <div class="footer"><span>Investor Pitch Deck</span><span>Confidential</span></div>
+    </div>
+
+    <!-- Slide 6: Market Opportunity -->
+    <div class="slide">
+        <div class="slide-header">
+            <div class="brand-group">
+                <img src="IMG_3813.PNG" alt="Logo" class="brand-logo">
+                <span class="brand-title">Bandhan Seva International</span>
+            </div>
+            <span class="slide-number">Slide 06 / 12</span>
+        </div>
+        <div>
+            <h2>Market Opportunity</h2>
+        </div>
+        <div class="grid-2">
+            <div class="card">
+                <h3>Bangladesh → India Corridor</h3>
+                <ul>
+                    <li>Consistently growing medical travel demand</li>
+                    <li>World-class trusted hospitals in India</li>
+                    <li>Highly affordable specialized treatments</li>
+                </ul>
+            </div>
+            <div class="card" style="background: #f0f9ff; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
+                <h3>Increasing Digital Adoption</h3>
+                <p class="highlight" style="font-size: 22px; margin: 5px 0 0 0;">Perfect Timing.</p>
+            </div>
+        </div>
+        <div class="footer"><span>Investor Pitch Deck</span><span>Confidential</span></div>
+    </div>
+
+    <!-- Slide 7: Business Model -->
+    <div class="slide">
+        <div class="slide-header">
+            <div class="brand-group">
+                <img src="IMG_3813.PNG" alt="Logo" class="brand-logo">
+                <span class="brand-title">Bandhan Seva International</span>
+            </div>
+            <span class="slide-number">Slide 07 / 12</span>
+        </div>
+        <div>
+            <h2>Business Model & Revenue</h2>
+        </div>
+        <div class="grid-2">
+            <div class="card">
+                <h3>Revenue Streams</h3>
+                <ul>
+                    <li>Hospital Partnerships & Commissions</li>
+                    <li>End-to-End Concierge Packages</li>
+                    <li>Accommodation Partnerships</li>
+                    <li>Transportation & Logistics Services</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Future Growth</h3>
+                <ul>
+                    <li>Future AI SaaS Integration</li>
+                    <li>Future B2B Corporate Solutions</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer"><span>Investor Pitch Deck</span><span>Confidential</span></div>
+    </div>
+
+    <!-- Slide 8: Roadmap -->
+    <div class="slide">
+        <div class="slide-header">
+            <div class="brand-group">
+                <img src="IMG_3813.PNG" alt="Logo" class="brand-logo">
+                <span class="brand-title">Bandhan Seva International</span>
+            </div>
+            <span class="slide-number">Slide 08 / 12</span>
+        </div>
+        <div>
+            <h2>Roadmap</h2>
+        </div>
+        <div class="grid-2">
+            <div class="card">
+                <h3>Today</h3>
+                <ul>
+                    <li>✅ Website, Facebook, LinkedIn, Brand</li>
+                </ul>
+                <h3 style="margin-top: 10px;">Next (Automation)</h3>
+                <ul>
+                    <li>🤖 AI Assistant, Lead Qualification, CRM</li>
+                </ul>
+            </div>
+            <div class="card" style="display: flex; flex-direction: column; justify-content: center;">
+                <h3>Later (Expansion)</h3>
+                <ul>
+                    <li>📱 Proprietary Mobile App</li>
+                    <li>👨‍⚕️ Scaled Healthcare Companion Network</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer"><span>Investor Pitch Deck</span><span>Confidential</span></div>
+    </div>
+
+    <!-- Slide 9: Funding -->
+    <div class="slide">
+        <div class="slide-header">
+            <div class="brand-group">
+                <img src="IMG_3813.PNG" alt="Logo" class="brand-logo">
+                <span class="brand-title">Bandhan Seva International</span>
+            </div>
+            <span class="slide-number">Slide 09 / 12</span>
+        </div>
+        <div>
+            <h2>Funding Request: <span class="highlight">₹1 Crore Pre-Seed</span></h2>
+        </div>
+        <div class="card">
+            <h3>Use of Funds Allocation</h3>
+            <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 6px;">
+                <li>🚀 <strong>35%</strong> — Product Development & AI Infrastructure</li>
+                <li>📢 <strong>25%</strong> — Marketing & Patient Acquisition</li>
+                <li>🤝 <strong>20%</strong> — Hospital Partnerships</li>
+                <li>⚙️ <strong>10%</strong> — Operations &nbsp;|&nbsp; 👥 <strong>10%</strong> — Core Team</li>
+            </ul>
+        </div>
+        <div class="footer"><span>Investor Pitch Deck</span><span>Confidential</span></div>
+    </div>
+
+    <!-- Slide 10: Founder -->
+    <div class="slide">
+        <div class="slide-header">
+            <div class="brand-group">
+                <img src="IMG_3813.PNG" alt="Logo" class="brand-logo">
+                <span class="brand-title">Bandhan Seva International</span>
+            </div>
+            <span class="slide-number">Slide 10 / 12</span>
+        </div>
+        <div>
+            <h2>Founder & Leadership</h2>
+        </div>
+        <div class="card" style="background: #f0f9ff; border-color: #bae6fd;">
+            <h3 style="margin: 0 0 5px 0; color: var(--dark-blue);">Adhilsha Niza Noushad</h3>
+            <p style="margin: 0 0 10px 0;"><strong>Founder & CEO</strong></p>
+            <ul style="margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 5px;">
+                <li>MBBS Graduate</li>
+                <li>Operations & Supply Chain Professional</li>
+                <li>Certified Prompt Engineer</li>
+                <li>Indian entrepreneur based in Bangladesh</li>
+            </ul>
+            <p style="margin: 10px 0 0 0; font-style: italic; color: var(--primary-blue);">Building a trusted healthcare bridge between Bangladesh and India.</p>
+        </div>
+        <div class="footer"><span>Investor Pitch Deck</span><span>Confidential</span></div>
+    </div>
+
+    <!-- Slide 11: Vision -->
+    <div class="slide" style="justify-content: center; align-items: center; text-align: center;">
+        <div class="slide-header" style="width: 100%; position: absolute; top: 20px; left: 0; right: 0; padding: 0 40px; box-sizing: border-box;">
+            <div class="brand-group">
+                <img src="IMG_3813.PNG" alt="Logo" class="brand-logo">
+                <span class="brand-title">Bandhan Seva International</span>
+            </div>
+            <span class="slide-number">Slide 11 / 12</span>
+        </div>
+        <h2 style="max-width: 700px; font-size: 28px; line-height: 1.4; color: var(--dark-blue); margin-top: 30px;">
+            "Become South Asia's most trusted Medical Tourism platform, combining technology with compassionate human support to simplify cross-border healthcare."
+        </h2>
+        <div class="footer" style="width: 100%; position: absolute; bottom: 15px; left: 0; padding: 0 40px; box-sizing: border-box;"><span>Investor Pitch Deck</span><span>Confidential</span></div>
+    </div>
+
+    <!-- Slide 12: Contact -->
+    <div class="slide">
+        <div class="slide-header">
+            <div class="brand-group">
+                <img src="IMG_3813.PNG" alt="Logo" class="brand-logo">
+                <span class="brand-title">Bandhan Seva International</span>
+            </div>
+            <span class="slide-number">Slide 12 / 12</span>
+        </div>
+        <div>
+            <h2>Contact & Channels</h2>
+        </div>
+        <div class="card">
+            <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: 14px;">
+                <li>🌐 <strong>Website:</strong> <a href="https://bandhansevainternational-beep.github.io/bandhanseva/" target="_blank">bandhansevainternational-beep.github.io/bandhanseva/</a></li>
+                <li>📧 <strong>Email:</strong> <a href="mailto:bandhansevainternational@gmail.com">bandhansevainternational@gmail.com</a></li>
+                <li>💬 <strong>WhatsApp:</strong> <a href="https://wa.me/8801347011979" target="_blank">+880 1347 011979</a></li>
+                <li>💼 <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/company/bandhan-seva-international/" target="_blank">Company LinkedIn Profile</a></li>
+                <li>📘 <strong>Facebook:</strong> <a href="https://www.facebook.com/share/19HMNQTMg6/" target="_blank">Facebook Page</a></li>
+                <li>📸 <strong>Instagram:</strong> <a href="https://www.instagram.com/bandhansevainternational?igsh=Y3czaGtnZ29pZmw3" target="_blank">Instagram Profile</a></li>
+            </ul>
+        </div>
+        <div class="footer"><span>Investor Pitch Deck</span><span>Confidential</span></div>
+    </div>
+
+</body>
+  </html>
