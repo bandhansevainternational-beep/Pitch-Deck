@@ -155,7 +155,7 @@
         a { color: var(--primary-blue); text-decoration: none; }
         a:hover { text-decoration: underline; }
         .highlight { color: var(--primary-blue); font-weight: bold; }
-      @media print {
+    @media print {
     @page {
       size: landscape;
       margin: 0;
@@ -165,24 +165,29 @@
       height: 100% !important;
       margin: 0 !important;
       padding: 0 !important;
+      overflow: hidden !important;
       background: #ffffff !important;
       -webkit-print-color-adjust: exact !important;
       print-color-adjust: exact !important;
     }
     .slide {
-      width: 100vw !important;
+      width: 100% !important;
       height: 100vh !important;
-      max-width: 100% !important;
-      max-height: 100% !important;
+      max-height: 100vh !important;
+      box-sizing: border-box !important;
       box-shadow: none !important;
       margin: 0 !important;
       border: none !important;
+      page-break-before: always !important;
+      break-before: page !important;
       page-break-inside: avoid !important;
       break-inside: avoid !important;
+      overflow: hidden !important;
     }
-    .slide:not(:last-child) {
-      page-break-after: always !important;
-      break-after: page !important;
+    .slide:first-child,
+    .slide:first-of-type {
+      page-break-before: auto !important;
+      break-before: auto !important;
     }
   }    
     </style>
