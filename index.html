@@ -155,27 +155,36 @@
         a { color: var(--primary-blue); text-decoration: none; }
         a:hover { text-decoration: underline; }
         .highlight { color: var(--primary-blue); font-weight: bold; }
-        @media print {
+      @media print {
     @page {
       size: landscape;
       margin: 0;
     }
-    body {
+    html, body {
+      width: 100% !important;
+      height: 100% !important;
+      margin: 0 !important;
+      padding: 0 !important;
       background: #ffffff !important;
       -webkit-print-color-adjust: exact !important;
       print-color-adjust: exact !important;
     }
     .slide {
-      page-break-after: always !important;
-      break-after: page !important;
       width: 100vw !important;
       height: 100vh !important;
       max-width: 100% !important;
+      max-height: 100% !important;
       box-shadow: none !important;
       margin: 0 !important;
       border: none !important;
+      page-break-inside: avoid !important;
+      break-inside: avoid !important;
     }
-  }
+    .slide:not(:last-child) {
+      page-break-after: always !important;
+      break-after: page !important;
+    }
+  }    
     </style>
 </head>
 <body>
