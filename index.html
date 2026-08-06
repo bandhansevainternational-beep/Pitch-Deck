@@ -155,6 +155,27 @@
         a { color: var(--primary-blue); text-decoration: none; }
         a:hover { text-decoration: underline; }
         .highlight { color: var(--primary-blue); font-weight: bold; }
+        @media print {
+    @page {
+      size: landscape;
+      margin: 0;
+    }
+    body {
+      background: #ffffff !important;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .slide {
+      page-break-after: always !important;
+      break-after: page !important;
+      width: 100vw !important;
+      height: 100vh !important;
+      max-width: 100% !important;
+      box-shadow: none !important;
+      margin: 0 !important;
+      border: none !important;
+    }
+  }
     </style>
 </head>
 <body>
